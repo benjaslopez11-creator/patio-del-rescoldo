@@ -39,6 +39,13 @@ const DISHES = [
 ];
 const N = DISHES.length;
 
+/* ---------- al recargar, siempre desde el inicio ---------- */
+if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+window.scrollTo(0, 0);
+addEventListener('beforeunload', () => window.scrollTo(0, 0));
+addEventListener('pageshow', () => { window.scrollTo(0, 0); if (lenis) lenis.scrollTo(0, { immediate: true }); });
+
 /* ---------- smooth scroll ---------- */
 let lenis = null;
 if (window.Lenis && !reduce) {
