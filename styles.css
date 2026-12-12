@@ -267,11 +267,15 @@ em{font-style:italic}
 .diet__img img{width:100%;height:100%;object-fit:contain;transition:transform 1s var(--ease)}
 .diet__img:hover img{transform:rotate(8deg) scale(1.03)!important}
 .diet__title{font:400 clamp(32px,3.4vw,50px)/1.05 var(--f-display);letter-spacing:-.02em;margin-bottom:12px}
-.diet__text > p{font:400 21px/1.4 var(--f-serif);color:rgba(247,241,229,.8)}
-.diet__list{list-style:none;margin:26px 0;display:grid;gap:4px}
-.diet__list li{display:flex;gap:14px;align-items:center;padding:12px 0;border-bottom:1px solid rgba(247,241,229,.1);font-size:16px}
-.diet__list li span{font-size:20px;width:28px;text-align:center}
-.diet__note{font:400 12px var(--f-mono)!important;letter-spacing:.08em;color:var(--brasa-2)!important}
+.diet__lead{font:400 21px/1.4 var(--f-serif);color:rgba(247,241,229,.8);max-width:480px}
+.diet__list{list-style:none;margin:28px 0 30px;display:grid;grid-template-columns:1fr 1fr;column-gap:28px;border-top:1px solid rgba(247,241,229,.12)}
+.diet__list li{display:grid;gap:4px;padding:16px 0 16px 18px;border-bottom:1px solid rgba(247,241,229,.12);position:relative}
+.diet__list li::before{content:"";position:absolute;left:0;top:24px;width:6px;height:6px;border-radius:50%;background:var(--brasa)}
+.diet__list b{font:500 16px/1.3 var(--f-sans);color:var(--maiz)}
+.diet__list span{font-size:14.5px;line-height:1.45;color:var(--muted-d)}
+.diet__steps{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.diet__steps li{display:flex;flex-direction:column;gap:10px;font-size:14px;line-height:1.4;color:rgba(247,241,229,.85);padding:14px;border:1px solid rgba(247,241,229,.14);border-radius:6px}
+.diet__steps span{font:400 11px var(--f-mono);letter-spacing:.12em;color:var(--brasa-2);width:26px;height:26px;border:1px solid var(--brasa-2);border-radius:50%;display:grid;place-items:center}
 
 /* =========================================================
    7. CÓMO LLEGAR
@@ -404,6 +408,9 @@ em{font-style:italic}
   .fact:nth-child(even){padding-left:16px!important;border-left:1px solid rgba(48,41,35,.12)}
   .diet{grid-template-columns:1fr}
   .diet__img{max-width:320px;margin:0 auto;width:100%}
+  .diet__list{grid-template-columns:1fr}
+  .diet__steps{grid-template-columns:1fr}
+  .diet__steps li{flex-direction:row;align-items:center}
   .visit__photo{min-height:360px}
   .field-row{grid-template-columns:1fr}
   .foot__cols{grid-template-columns:1fr}

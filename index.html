@@ -225,15 +225,20 @@
       <div class="diet__img reveal-img"><img src="assets/img/d2-tetela.webp" alt="Tetela de frijol negro con hoja santa" loading="lazy"></div>
       <div class="diet__text">
         <h3 class="diet__title">Restricciones alimentarias</h3>
-        <p>Adaptamos el menú completo si nos avisas al reservar.</p>
+        <p class="diet__lead">Adaptamos los seis tiempos completos, sin quitar ninguno. Solo dinos qué necesitas al reservar.</p>
         <ul class="diet__list">
-          <li><span>🌿</span>Vegetariano</li>
-          <li><span>🌾</span>Sin gluten</li>
-          <li><span>🥛</span>Sin lácteos</li>
-          <li><span>🥜</span>Alergias a semillas o frutos secos</li>
-          <li><span>🐟</span>Sin pescado ni mariscos</li>
+          <li><b>Vegetariano</b><span>Los seis tiempos sin carne ni pescado.</span></li>
+          <li><b>Vegano</b><span>Sin productos animales. Requiere 48 horas de aviso.</span></li>
+          <li><b>Sin gluten</b><span>Nuestra masa es de maíz. Cuidamos salsas y postre.</span></li>
+          <li><b>Sin lácteos</b><span>El quesillo y la crema se cambian por pepita.</span></li>
+          <li><b>Sin pescado ni mariscos</b><span>Sustituimos el caldo de piedra.</span></li>
+          <li><b>Alergias</b><span>Semillas, frutos secos u otras: escríbelas en tu reserva.</span></li>
         </ul>
-        <p class="diet__note">El menú vegano requiere 48 horas de aviso.</p>
+        <ol class="diet__steps">
+          <li><span>1</span>Márcalo al reservar</li>
+          <li><span>2</span>Te confirmamos el menú por correo</li>
+          <li><span>3</span>Quien te sirve ya lo sabe</li>
+        </ol>
       </div>
     </div>
   </div>
@@ -296,8 +301,10 @@
         <legend>Restricciones</legend>
         <div class="chips">
           <label><input type="checkbox" name="dieta" value="vegetariano"><span>Vegetariano</span></label>
+          <label><input type="checkbox" name="dieta" value="vegano"><span>Vegano</span></label>
           <label><input type="checkbox" name="dieta" value="sin gluten"><span>Sin gluten</span></label>
           <label><input type="checkbox" name="dieta" value="sin lácteos"><span>Sin lácteos</span></label>
+          <label><input type="checkbox" name="dieta" value="sin pescado"><span>Sin pescado</span></label>
           <label><input type="checkbox" name="dieta" value="alergias"><span>Alergias</span></label>
           <label><input type="checkbox" name="maridaje" value="si"><span>Con maridaje</span></label>
         </div>
